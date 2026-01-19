@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <group android:scaleX="0.8"
+        android:scaleY="0.8"
+        android:pivotX="54"
+        android:pivotY="54">
+        
+        <!-- K -->
+        <path
+            android:fillColor="@color/kyduka_white"
+            android:pathData="M25,30h6v30h-6v-12l9,12h8l-11,-14l9,-11h-8l-7,9v-14z" />
+        
+        <!-- Y -->
+        <path
+            android:fillColor="@color/kyduka_white"
+            android:pathData="M45,30h6v14l6,-9h8l-8,12v13h-6v-13l-6,9v-14z" />
+        
+        <!-- Dash -->
+        <path
+            android:fillColor="@color/kyduka_secondary"
+            android:pathData="M65,44h8v6h-8z" />
+        
+        <!-- D -->
+        <path
+            android:fillColor="@color/kyduka_white"
+            android:pathData="M75,30h9c4,0 7,3 7,7v16c0,4 -3,7 -7,7h-9v-30zm6,6v18h3c1,0 1,-1 1,-3v-12c0,-2 0,-3 -1,-3h-3z" />
+        
+    </group>
+</vector>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme -->
+    <style name="Theme.KydukaGateway" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/kyduka_primary</item>
+        <item name="colorPrimaryVariant">@color/kyduka_primary</item>
+        <item name="colorOnPrimary">@color/kyduka_white</item>
+        <item name="colorSecondary">@color/kyduka_secondary</item>
+        <item name="colorSecondaryVariant">@color/kyduka_secondary</item>
+        <item name="colorOnSecondary">@color/kyduka_white</item>
+        <item name="android:statusBarColor">@color/kyduka_primary</item>
+        <item name="android:navigationBarColor">@color/kyduka_primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Splash screen theme -->
+    <style name="Theme.KydukaGateway.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/kyduka_primary</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_kyduka_logo</item>
+        <item name="windowSplashScreenAnimationDuration">1000</item>
+        <item name="postSplashScreenTheme">@style/Theme.KydukaGateway</item>
+        <item name="android:statusBarColor">@color/kyduka_primary</item>
+        <item name="android:navigationBarColor">@color/kyduka_primary</item>
+    </style>
+</resources>

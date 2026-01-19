@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="80dp"
+    android:viewportWidth="200"
+    android:viewportHeight="80">
+    
+    <!-- Background -->
+    <path
+        android:fillColor="@color/kyduka_primary"
+        android:pathData="M0,0h200v80h-200z" />
+    
+    <!-- KY text -->
+    <path
+        android:fillColor="@color/kyduka_white"
+        android:pathData="M20,20h8v40h-8v-16l12,16h10l-14,-18l12,-14h-10l-10,12v-20z" />
+    
+    <path
+        android:fillColor="@color/kyduka_white"
+        android:pathData="M50,20h8v18l8,-12h10l-10,15v17h-8v-17l-8,12v-18z" />
+    
+    <!-- Dash -->
+    <path
+        android:fillColor="@color/kyduka_secondary"
+        android:pathData="M80,36h12v8h-12z" />
+    
+    <!-- DUKA text -->
+    <path
+        android:fillColor="@color/kyduka_white"
+        android:pathData="M105,20h12c6,0 10,4 10,10v20c0,6 -4,10 -10,10h-12v-40zm8,8v24h4c2,0 2,-2 2,-4v-16c0,-2 0,-4 -2,-4h-4z" />
+    
+    <path
+        android:fillColor="@color/kyduka_white"
+        android:pathData="M135,20h8v25c0,3 1,4 4,4s4,-1 4,-4v-25h8v25c0,7 -4,11 -12,11s-12,-4 -12,-11v-25z" />
+    
+    <path
+        android:fillColor="@color/kyduka_white"
+        android:pathData="M165,20h8v16l8,-16h8l-10,18l10,14h-8l-8,-14v14h-8v-32z" />
+    
+    <path
+        android:fillColor="@color/kyduka_white"
+        android:pathData="M185,20h8l-6,32h-8l6,-32z" />
+    
+</vector>

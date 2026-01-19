@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kyduka</string>
+    <string name="loading_message">Loading Kyduka...</string>
+    <string name="error_no_internet">No Internet Connection</string>
+    <string name="error_message">Oops! Something went wrong</string>
+    <string name="retry_button">Try Again</string>
+    <string name="exit_confirmation">Press back again to exit</string>
+    <string name="website_url">https://kyduka.com/</string>
+    <string name="website_domain">kyduka.com</string>
+</resources>
